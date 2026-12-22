@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>EXPIM — Управленческий отчёт</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#overview" aria-label="EXPIM, обзор">EXPIM<span aria-hidden="true"></span></a>
+      <nav aria-label="Разделы">
+        <a href="#overview" data-nav="overview">Обзор</a>
+        <a href="#operations" data-nav="operations">Операции</a>
+        <a href="#stock" data-nav="stock">Остатки</a>
+      </nav>
+      <button class="button primary" type="button" data-action="create"><span aria-hidden="true">+</span> Добавить операцию</button>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="page-heading">
+      <div>
+        <h1 id="page-title">Управленческий отчёт</h1>
+        <p id="page-subtitle" class="muted"></p>
+      </div>
+      <form class="period" id="period">
+        <label>С <input name="from" type="date" required aria-label="Начало периода"></label>
+        <label>По <input name="to" type="date" required aria-label="Конец периода"></label>
+        <button class="button" type="submit">Применить</button>
+        <button class="text-button" type="button" data-action="reset">Весь период</button>
+      </form>
+    </div>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <p id="page-error" class="error" role="alert" hidden></p>
+    <div id="content" aria-busy="true"><p class="muted" role="status">Загружаем отчёт…</p></div>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <header class="modal-head">
+      <h2 id="modal-title"></h2>
+      <button class="close" type="button" data-action="close" aria-label="Закрыть">×</button>
+    </header>
+    <div id="modal-body"></div>
+  </dialog>
+</body>
+</html>

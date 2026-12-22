@@ -1,0 +1,5 @@
+[
+  {"external_id": "PO-001", "date": "2026-12-01", "sku": "A", "qty": 1, "unit_cost": 800},
+  {"external_id": "PO-002", "date": "2026-12-03", "sku": "A", "qty": 3, "unit_cost": 1000},
+  {"external_id": "PO-003", "date": "2026-12-04", "sku": "B", "qty": 5, "unit_cost": 600}
+]
